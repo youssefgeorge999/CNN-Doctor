@@ -1,0 +1,21 @@
+﻿# Python & Environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+.ipynb_checkpoints/
+
+# Datasets & Model Weights
+data/
+datasets/
+checkpoints/
+logs/
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.onnx
+*.safetensors
+*.csv
+*.zip
