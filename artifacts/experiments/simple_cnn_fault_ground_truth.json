@@ -1,0 +1,1053 @@
+{
+  "WARNING": "Researcher-only ground truth. Never provide this file to the LLM agent.",
+  "model_name": "simple_cnn",
+  "operation": "additive_gaussian_perturbation_on_selected_output_weight_rows",
+  "target_parameter": "classifier.3.weight",
+  "target_classes": [
+    6,
+    8
+  ],
+  "target_columns_per_class": {
+    "6": [
+      1,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      17,
+      19,
+      20,
+      22,
+      24,
+      26,
+      27,
+      31,
+      32,
+      33,
+      34,
+      35,
+      37,
+      38,
+      42,
+      44,
+      45,
+      47,
+      48,
+      49,
+      52,
+      59,
+      65,
+      66,
+      68,
+      69,
+      72,
+      73,
+      76,
+      77,
+      78,
+      80,
+      81,
+      83,
+      88,
+      90,
+      91,
+      94,
+      98,
+      100,
+      101,
+      105,
+      106,
+      107,
+      111,
+      113,
+      115,
+      116,
+      118,
+      120,
+      121,
+      122,
+      124
+    ],
+    "8": [
+      2,
+      3,
+      11,
+      12,
+      15,
+      16,
+      20,
+      22,
+      23,
+      24,
+      27,
+      29,
+      32,
+      33,
+      34,
+      35,
+      36,
+      39,
+      40,
+      42,
+      43,
+      44,
+      45,
+      47,
+      48,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      63,
+      64,
+      65,
+      68,
+      69,
+      70,
+      72,
+      76,
+      77,
+      79,
+      82,
+      84,
+      85,
+      86,
+      91,
+      93,
+      94,
+      96,
+      99,
+      102,
+      110,
+      111,
+      112,
+      114,
+      115,
+      119,
+      120,
+      121,
+      122,
+      125,
+      126,
+      127
+    ]
+  },
+  "magnitude_in_weight_std_units": 6.0,
+  "healthy_weight_std": 0.08340036123991013,
+  "fault_seed": 1001,
+  "num_modified_elements": 128,
+  "modified_elements": [
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 1,
+      "original_value": 0.05400058999657631,
+      "corrupted_value": 0.32919588685035706
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 5,
+      "original_value": 0.052120860666036606,
+      "corrupted_value": -0.5895392298698425
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 6,
+      "original_value": 0.04284800589084625,
+      "corrupted_value": -0.9968328475952148
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 7,
+      "original_value": 0.07360517233610153,
+      "corrupted_value": 1.1050313711166382
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 8,
+      "original_value": -0.10028202086687088,
+      "corrupted_value": -0.37676286697387695
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 9,
+      "original_value": -7.38431845093146e-05,
+      "corrupted_value": 0.2550646960735321
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 10,
+      "original_value": -0.06418788433074951,
+      "corrupted_value": -0.7464650869369507
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 11,
+      "original_value": -0.03720476105809212,
+      "corrupted_value": -0.1360175758600235
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 12,
+      "original_value": 0.05159000679850578,
+      "corrupted_value": 0.623081624507904
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 13,
+      "original_value": 0.09803492575883865,
+      "corrupted_value": 0.4110756814479828
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 14,
+      "original_value": -0.017319204285740852,
+      "corrupted_value": -0.04787946492433548
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 17,
+      "original_value": -0.02601117081940174,
+      "corrupted_value": -0.4553479552268982
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 19,
+      "original_value": -0.048221200704574585,
+      "corrupted_value": 0.9443267583847046
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 20,
+      "original_value": 0.06728500127792358,
+      "corrupted_value": 0.03304227814078331
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 22,
+      "original_value": -0.22580750286579132,
+      "corrupted_value": -1.204008936882019
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 24,
+      "original_value": 0.03633684664964676,
+      "corrupted_value": 0.5605109333992004
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 26,
+      "original_value": -0.01699894107878208,
+      "corrupted_value": -0.8235191106796265
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 27,
+      "original_value": -0.09784837812185287,
+      "corrupted_value": -0.18519902229309082
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 31,
+      "original_value": 0.11336316913366318,
+      "corrupted_value": 0.10536167025566101
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 32,
+      "original_value": 0.04374920576810837,
+      "corrupted_value": -0.4474593698978424
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 33,
+      "original_value": 0.06600256264209747,
+      "corrupted_value": 0.16034846007823944
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 34,
+      "original_value": -0.1067391186952591,
+      "corrupted_value": -0.3533509373664856
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 35,
+      "original_value": 0.09900089353322983,
+      "corrupted_value": 0.3522031903266907
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 37,
+      "original_value": 0.01191430352628231,
+      "corrupted_value": 0.4448685944080353
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 38,
+      "original_value": -0.09427574276924133,
+      "corrupted_value": 0.12290070950984955
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 42,
+      "original_value": -0.021380556747317314,
+      "corrupted_value": 0.08073313534259796
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 44,
+      "original_value": 0.0002671043621376157,
+      "corrupted_value": -0.2634567320346832
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 45,
+      "original_value": 0.06536024063825607,
+      "corrupted_value": 0.6036978363990784
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 47,
+      "original_value": 0.04545379430055618,
+      "corrupted_value": -0.27358129620552063
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 48,
+      "original_value": -0.15369939804077148,
+      "corrupted_value": 0.7054509520530701
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 49,
+      "original_value": 0.07800997048616409,
+      "corrupted_value": 0.12161111831665039
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 52,
+      "original_value": 0.06495106220245361,
+      "corrupted_value": 1.0832980871200562
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 59,
+      "original_value": -0.06271146982908249,
+      "corrupted_value": -0.14773601293563843
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 65,
+      "original_value": -0.03872738778591156,
+      "corrupted_value": -0.14264489710330963
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 66,
+      "original_value": 0.08805713057518005,
+      "corrupted_value": 0.3019477128982544
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 68,
+      "original_value": -0.15544626116752625,
+      "corrupted_value": 0.19339540600776672
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 69,
+      "original_value": 0.030309336259961128,
+      "corrupted_value": 0.7578890919685364
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 72,
+      "original_value": 0.08271244168281555,
+      "corrupted_value": 0.17524723708629608
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 73,
+      "original_value": -0.1080065667629242,
+      "corrupted_value": 0.2428486943244934
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 76,
+      "original_value": -0.15039591491222382,
+      "corrupted_value": 0.15113465487957
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 77,
+      "original_value": -0.2001539021730423,
+      "corrupted_value": -0.6248924732208252
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 78,
+      "original_value": -0.03980255872011185,
+      "corrupted_value": 0.18282443284988403
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 80,
+      "original_value": 0.06430985778570175,
+      "corrupted_value": -0.6368908286094666
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 81,
+      "original_value": -0.17994724214076996,
+      "corrupted_value": -0.5181124210357666
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 83,
+      "original_value": -0.24422553181648254,
+      "corrupted_value": -0.3559901714324951
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 88,
+      "original_value": 0.043850839138031006,
+      "corrupted_value": 0.7364615797996521
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 90,
+      "original_value": -0.14726783335208893,
+      "corrupted_value": -0.12662728130817413
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 91,
+      "original_value": -0.0013124622637405992,
+      "corrupted_value": 0.5522052049636841
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 94,
+      "original_value": 0.003774509998038411,
+      "corrupted_value": -0.0495593398809433
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 98,
+      "original_value": -0.11452051252126694,
+      "corrupted_value": 0.2922268509864807
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 100,
+      "original_value": -0.10591235011816025,
+      "corrupted_value": -0.7696341276168823
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 101,
+      "original_value": -0.08306427299976349,
+      "corrupted_value": 0.07739920914173126
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 105,
+      "original_value": 0.017973946407437325,
+      "corrupted_value": -0.2423946112394333
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 106,
+      "original_value": -0.20848959684371948,
+      "corrupted_value": 0.09375399351119995
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 107,
+      "original_value": -0.09389098733663559,
+      "corrupted_value": -0.3492235839366913
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 111,
+      "original_value": 0.025309136137366295,
+      "corrupted_value": -0.6775143146514893
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 113,
+      "original_value": 0.0184639822691679,
+      "corrupted_value": -0.5598210096359253
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 115,
+      "original_value": 0.08408177644014359,
+      "corrupted_value": 0.42696866393089294
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 116,
+      "original_value": 0.02991344779729843,
+      "corrupted_value": -0.22413110733032227
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 118,
+      "original_value": 0.11400263756513596,
+      "corrupted_value": 0.2418859899044037
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 120,
+      "original_value": -0.029120001941919327,
+      "corrupted_value": -0.9326580762863159
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 121,
+      "original_value": 0.019135236740112305,
+      "corrupted_value": 0.1892480105161667
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 122,
+      "original_value": 0.1012144535779953,
+      "corrupted_value": 0.09487783163785934
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 6,
+      "col": 124,
+      "original_value": 0.13341712951660156,
+      "corrupted_value": -0.4273830056190491
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 2,
+      "original_value": 0.018770670518279076,
+      "corrupted_value": 0.591233491897583
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 3,
+      "original_value": 0.01565374620258808,
+      "corrupted_value": 0.26913484930992126
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 11,
+      "original_value": 0.07738396525382996,
+      "corrupted_value": -0.5141929388046265
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 12,
+      "original_value": 0.03223467618227005,
+      "corrupted_value": -0.32191598415374756
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 15,
+      "original_value": -0.054778605699539185,
+      "corrupted_value": -0.012112431228160858
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 16,
+      "original_value": -0.05508522689342499,
+      "corrupted_value": 1.0450756549835205
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 20,
+      "original_value": 0.04306456446647644,
+      "corrupted_value": 0.04064950346946716
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 22,
+      "original_value": 0.06775636225938797,
+      "corrupted_value": -0.31620466709136963
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 23,
+      "original_value": -0.09779797494411469,
+      "corrupted_value": 0.2179861217737198
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 24,
+      "original_value": -0.010798672214150429,
+      "corrupted_value": 0.13423438370227814
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 27,
+      "original_value": -0.18136341869831085,
+      "corrupted_value": 0.11951635777950287
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 29,
+      "original_value": -0.04321523383259773,
+      "corrupted_value": -0.3738974332809448
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 32,
+      "original_value": -0.09289246052503586,
+      "corrupted_value": 0.20345640182495117
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 33,
+      "original_value": 0.02197234518826008,
+      "corrupted_value": -1.2323945760726929
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 34,
+      "original_value": 0.015217427164316177,
+      "corrupted_value": 0.18012556433677673
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 35,
+      "original_value": -0.04777393490076065,
+      "corrupted_value": -0.6138216853141785
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 36,
+      "original_value": 0.014373930171132088,
+      "corrupted_value": -0.6525624394416809
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 39,
+      "original_value": 0.12173200398683548,
+      "corrupted_value": -0.2778626084327698
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 40,
+      "original_value": 0.0023612137883901596,
+      "corrupted_value": -0.15487763285636902
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 42,
+      "original_value": -0.03672808036208153,
+      "corrupted_value": -0.21166594326496124
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 43,
+      "original_value": -0.11975986510515213,
+      "corrupted_value": 0.09370344132184982
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 44,
+      "original_value": 0.016347911208868027,
+      "corrupted_value": -0.4539392292499542
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 45,
+      "original_value": 0.07196596264839172,
+      "corrupted_value": 0.15988199412822723
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 47,
+      "original_value": 0.01691310480237007,
+      "corrupted_value": -0.2386595755815506
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 48,
+      "original_value": 0.011444225907325745,
+      "corrupted_value": 0.14639626443386078
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 55,
+      "original_value": 0.0895334780216217,
+      "corrupted_value": 0.5094509124755859
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 56,
+      "original_value": -0.05156188830733299,
+      "corrupted_value": 0.47506046295166016
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 57,
+      "original_value": 0.06583946943283081,
+      "corrupted_value": 0.7343538403511047
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 58,
+      "original_value": 0.08176866918802261,
+      "corrupted_value": -0.5644307136535645
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 59,
+      "original_value": -0.00044570781756192446,
+      "corrupted_value": -0.07487837225198746
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 60,
+      "original_value": 0.08283637464046478,
+      "corrupted_value": 0.5436164140701294
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 61,
+      "original_value": 0.05892898887395859,
+      "corrupted_value": 0.3375758230686188
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 63,
+      "original_value": -0.014091393910348415,
+      "corrupted_value": -0.7505008578300476
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 64,
+      "original_value": -0.07776988297700882,
+      "corrupted_value": -0.9240087866783142
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 65,
+      "original_value": -0.06023823842406273,
+      "corrupted_value": 0.21185433864593506
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 68,
+      "original_value": -0.022714847698807716,
+      "corrupted_value": 0.636164665222168
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 69,
+      "original_value": -0.11391407996416092,
+      "corrupted_value": -0.5808342099189758
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 70,
+      "original_value": -0.1530732661485672,
+      "corrupted_value": -0.11037953197956085
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 72,
+      "original_value": 0.028778795152902603,
+      "corrupted_value": 0.09423069655895233
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 76,
+      "original_value": -0.03305432200431824,
+      "corrupted_value": 0.792420506477356
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 77,
+      "original_value": -0.10508054494857788,
+      "corrupted_value": -0.15577848255634308
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 79,
+      "original_value": 0.0750364139676094,
+      "corrupted_value": 0.6199315786361694
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 82,
+      "original_value": -0.07804540544748306,
+      "corrupted_value": 0.19357329607009888
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 84,
+      "original_value": 0.10101554542779922,
+      "corrupted_value": 0.053722165524959564
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 85,
+      "original_value": -0.028079304844141006,
+      "corrupted_value": -0.5866926312446594
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 86,
+      "original_value": 0.06674859672784805,
+      "corrupted_value": -0.16423344612121582
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 91,
+      "original_value": -0.04031038284301758,
+      "corrupted_value": 0.5226831436157227
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 93,
+      "original_value": -0.009317025542259216,
+      "corrupted_value": -0.097247414290905
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 94,
+      "original_value": 0.009881971403956413,
+      "corrupted_value": 0.20505563914775848
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 96,
+      "original_value": 0.028856178745627403,
+      "corrupted_value": -0.5164976716041565
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 99,
+      "original_value": -0.11661547422409058,
+      "corrupted_value": -1.0644811391830444
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 102,
+      "original_value": 0.038510940968990326,
+      "corrupted_value": -0.46339908242225647
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 110,
+      "original_value": 0.05802258476614952,
+      "corrupted_value": 0.7597013711929321
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 111,
+      "original_value": -0.06815837323665619,
+      "corrupted_value": 0.14872699975967407
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 112,
+      "original_value": 0.05386054143309593,
+      "corrupted_value": -0.3404747545719147
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 114,
+      "original_value": -0.010515627451241016,
+      "corrupted_value": -0.7660524845123291
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 115,
+      "original_value": -0.020795602351427078,
+      "corrupted_value": 0.8309834599494934
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 119,
+      "original_value": 0.041450366377830505,
+      "corrupted_value": 0.004810526967048645
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 120,
+      "original_value": -0.04607022926211357,
+      "corrupted_value": -0.054833605885505676
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 121,
+      "original_value": -0.16902127861976624,
+      "corrupted_value": -0.733466386795044
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 122,
+      "original_value": -0.16538889706134796,
+      "corrupted_value": 0.40391021966934204
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 125,
+      "original_value": 0.02528088353574276,
+      "corrupted_value": -0.05516522377729416
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 126,
+      "original_value": 0.07483827322721481,
+      "corrupted_value": -0.18300601840019226
+    },
+    {
+      "parameter": "classifier.3.weight",
+      "row": 8,
+      "col": 127,
+      "original_value": 0.06353718042373657,
+      "corrupted_value": -0.7405772805213928
+    }
+  ],
+  "measured_effect": {
+    "val_healthy_acc": 0.9898,
+    "val_corrupted_acc": 0.8336,
+    "test_healthy_acc": 0.9904,
+    "test_corrupted_acc": 0.842,
+    "test_predictions_changed": 1548
+  }
+}

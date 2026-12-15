@@ -1,0 +1,104 @@
+{
+  "model_name": "deep_cnn",
+  "model_class": "DeepCNN",
+  "dataset": "MNIST",
+  "input_shape": [
+    1,
+    28,
+    28
+  ],
+  "num_classes": 10,
+  "normalization": {
+    "mean": 0.1307,
+    "std": 0.3081
+  },
+  "state_dict_shapes": {
+    "features.0.weight": [
+      32,
+      1,
+      3,
+      3
+    ],
+    "features.0.bias": [
+      32
+    ],
+    "features.1.weight": [
+      32
+    ],
+    "features.1.bias": [
+      32
+    ],
+    "features.1.running_mean": [
+      32
+    ],
+    "features.1.running_var": [
+      32
+    ],
+    "features.1.num_batches_tracked": [],
+    "features.3.weight": [
+      32,
+      32,
+      3,
+      3
+    ],
+    "features.3.bias": [
+      32
+    ],
+    "features.6.weight": [
+      64,
+      32,
+      3,
+      3
+    ],
+    "features.6.bias": [
+      64
+    ],
+    "features.7.weight": [
+      64
+    ],
+    "features.7.bias": [
+      64
+    ],
+    "features.7.running_mean": [
+      64
+    ],
+    "features.7.running_var": [
+      64
+    ],
+    "features.7.num_batches_tracked": [],
+    "features.9.weight": [
+      64,
+      64,
+      3,
+      3
+    ],
+    "features.9.bias": [
+      64
+    ],
+    "classifier.1.weight": [
+      256,
+      3136
+    ],
+    "classifier.1.bias": [
+      256
+    ],
+    "classifier.4.weight": [
+      10,
+      256
+    ],
+    "classifier.4.bias": [
+      10
+    ]
+  },
+  "num_trainable_parameters": 870826,
+  "training": {
+    "epochs": 8,
+    "batch_size": 128,
+    "optimizer": "AdamW",
+    "lr": 0.002,
+    "weight_decay": 0.0001,
+    "scheduler": "CosineAnnealingLR",
+    "seed": 42,
+    "selected_epoch": 7
+  }
+}

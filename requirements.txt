@@ -1,0 +1,30 @@
+
+# Deep Learning
+torch
+torchvision
+
+# Data Processing
+numpy
+pandas
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine Learning Utilities
+scikit-learn
+tqdm
+
+# LLM Agent
+langchain
+langgraph
+langchain-google-genai
+
+# Configuration & Validation
+python-dotenv
+pydantic
+pyyaml
+
+# Jupyter Environment
+jupyter
+ipykernel
