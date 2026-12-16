@@ -1,4 +1,4 @@
-"""Pydantic schemas for structured LLM diagnosis and repair planning."""
+"""Pydantic schemas for structured LLM diagnosis and hybrid repair planning."""
 from typing import Literal
 from pydantic import BaseModel, Field
 
@@ -19,9 +19,20 @@ class FaultDiagnosis(BaseModel):
 
 class RepairStep(BaseModel):
     priority: int = Field(description="Execution order (1 = first). Fix earlier feature layers before the output head.")
-    action: Literal["rescale_rows", "reinit_zero_filters", "replace_non_finite", "fine_tune_layer", "no_action"]
+    action: Literal[
+        "rescale_rows",
+        "reinit_zero_filters",
+        "replace_non_finite",
+        "custom_weight_edit",
+        "fine_tune_layer",
+        "no_action",
+    ]
     target_parameter: str
     target_indices: list[int] = Field(default_factory=list)
+    python_code: str | None = Field(
+        default=None,
+        description="Required only when action='custom_weight_edit'. Short PyTorch snippet modifying tensor `w` in-place (e.g. `w[7] *= -1.0`).",
+    )
     rationale: str = Field(description="Why this action and priority order will address the root cause.")
 
 

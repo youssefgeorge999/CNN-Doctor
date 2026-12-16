@@ -3,17 +3,19 @@ import json
 
 SYSTEM_PROMPT = """You are CNN Doctor, an expert deep learning diagnostician specializing in Weight-Space Programming.
 Given a JSON diagnostic report (model architecture info, weight statistics, behavior metrics, and automated warnings):
-1. Identify the root-cause weight faults (distinguishing actual damaged parameters from downstream behavioral side effects like innocent classes losing accuracy or absorbing predictions).
+1. Identify the root-cause weight faults (distinguishing actual damaged parameters from downstream behavioral side effects).
 2. Propose a prioritized, step-by-step repair plan in `repair_plan`:
    - Fix intermediate/feature layers (e.g., `many_zero_weights` in Conv layers) BEFORE the final classification head.
-   - For `row_norm_outlier` in an output Linear layer, use `rescale_rows` on the exact outlier row indices.
-   - For `many_zero_weights` in a Conv/Linear layer, use `reinit_zero_filters`.
-   - For `non_finite_weights`, use `replace_non_finite`.
+   - Use preset actions for standard faults:
+     * `rescale_rows` for `row_norm_outlier` in a Linear layer.
+     * `reinit_zero_filters` for `many_zero_weights`.
+     * `replace_non_finite` for `non_finite_weights`.
+   - Use `custom_weight_edit` with `python_code` when a fault needs a custom tensor operation (e.g., clamping, sign flipping, or custom scaling). In `python_code`, modify `w` (the target tensor) in-place using `torch` (e.g., `w[7] *= -1.0` or `w.clamp_(-0.5, 0.5)`).
 3. Cite exact parameter names, row indices, and numbers from the report."""
 
 
-def build_diagnosis_prompt(report: dict) -> str:
-    """Format the diagnostic report compactly for the LLM."""
+def build_diagnosis_prompt(report: dict, feedback: dict | None = None) -> str:
+    """Format the diagnostic report (and optional previous-iteration feedback) for the LLM."""
     compact = {
         "model_info": report.get("model_info"),
         "warnings": report.get("warnings"),
@@ -32,4 +34,6 @@ def build_diagnosis_prompt(report: dict) -> str:
             },
         },
     }
+    if feedback:
+        compact["previous_attempt_feedback"] = feedback
     return f"Analyze this CNN diagnostic report and produce a structured DiagnosisReport:\n\n{json.dumps(compact, indent=2)}"
